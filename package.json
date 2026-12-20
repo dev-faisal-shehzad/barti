@@ -62,11 +62,11 @@
     "diagram": "node scripts/build-diagram.mjs"
   },
   "dependencies": {
-    "@napi-rs/keyring": "2.1.2",
-    "ws": "8.23.2"
+    "@napi-rs/keyring": "2.1.3",
+    "ws": "8.23.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/node": "22.20.8",
     "@types/ws": "8.18.2",
     "husky": "9.1.7",
